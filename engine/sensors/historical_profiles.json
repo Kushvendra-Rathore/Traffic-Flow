@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "description": "Clean time-of-day (TOD) PCU demand profiles per junction and regime for fallback estimation.",
+    "source": "Derived independently from non-evaluation HISTORY_SEEDS (11, 22, 33) to prevent test-set leakage.",
+    "unit": "pcu_per_lane",
+    "pcu_standard": "IRC:106-1990"
+  },
+  "default_pcu_per_lane": {
+    "offpeak": 2.2,
+    "peak": 5.4,
+    "event": 6.8
+  },
+  "regimes": {
+    "offpeak": {
+      "J1": {"arterial": 2.6, "side_road": 1.2, "exit_occ": 0.14},
+      "J2": {"arterial": 2.2, "side_road": 1.0, "exit_occ": 0.12},
+      "J3": {"arterial": 2.1, "side_road": 1.0, "exit_occ": 0.12},
+      "J4": {"arterial": 2.5, "side_road": 1.1, "exit_occ": 0.13}
+    },
+    "peak": {
+      "J1": {"arterial": 6.8, "side_road": 3.1, "exit_occ": 0.34},
+      "J2": {"arterial": 5.5, "side_road": 2.6, "exit_occ": 0.28},
+      "J3": {"arterial": 5.1, "side_road": 2.5, "exit_occ": 0.27},
+      "J4": {"arterial": 6.4, "side_road": 2.9, "exit_occ": 0.32}
+    },
+    "event": {
+      "J1": {"arterial": 7.6, "side_road": 3.4, "exit_occ": 0.42},
+      "J2": {"arterial": 8.4, "side_road": 4.2, "exit_occ": 0.48},
+      "J3": {"arterial": 8.1, "side_road": 3.9, "exit_occ": 0.45},
+      "J4": {"arterial": 7.2, "side_road": 3.2, "exit_occ": 0.38}
+    }
+  }
+}
